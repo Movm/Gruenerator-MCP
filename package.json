@@ -26,8 +26,8 @@
   "author": "Moritz Wächter",
   "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.30.0",
-    "@qdrant/js-client-rest": "^1.13.0",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@qdrant/js-client-rest": "^1.20.0",
     "cors": "^2.8.5",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
